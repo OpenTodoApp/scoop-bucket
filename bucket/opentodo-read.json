@@ -1,0 +1,37 @@
+{
+  "##": "Made by scripts/release/stores.sh in https://github.com/OpenTodoApp/OpenTodoRead: do not edit by hand.",
+  "version": "0.2.0",
+  "description": "Self-hosted reader: everything you follow, down to five articles a day",
+  "homepage": "https://read.open-todo.app",
+  "license": "AGPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": [
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/otr-windows-amd64.exe#/otr.exe"
+      ],
+      "hash": [
+        "24a16730d2894d26997f6b849ed3d4be9499ab8f37c8d62cc3deb0e821fbf79e",
+        "87d6b9839892818d520800144cf42ec2e04a6e199e3b50f51c0b785a737ac0b9"
+      ]
+    },
+    "arm64": {
+      "url": [
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.2.0/otr-windows-arm64.exe#/otr.exe"
+      ],
+      "hash": [
+        "6faa298bc45cc351a3fda079a036a0040bdad4325fdf94d329792928f9f64fc7",
+        "2704e7d896d1046a528c46fc55a8a88b84fefded1a5ff85bde8375e1798dc3d4"
+      ]
+    }
+  },
+  "bin": [
+    "opentodoread.exe",
+    "otr.exe"
+  ],
+  "persist": "data",
+  "env_set": {
+    "OTR_DATA_DIR": "$dir\\data"
+  }
+}
