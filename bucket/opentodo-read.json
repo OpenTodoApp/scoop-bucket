@@ -1,28 +1,28 @@
 {
   "##": "Made by scripts/release/stores.sh in https://github.com/OpenTodoApp/OpenTodoRead: do not edit by hand.",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Self-hosted reader: everything you follow, down to five articles a day",
   "homepage": "https://read.open-todo.app",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/otr-windows-amd64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.4.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.4.0/otr-windows-amd64.exe#/otr.exe"
       ],
       "hash": [
-        "94ba24f055e7116d2a8a7ceb7c731db90609820301e2fb88c5fe57b7b8deee09",
-        "8a4f09d79d626eb906a180e6af1f7a2fa4ed9e11db74ec149df2c5bc0eec4811"
+        "68a0eddc4c06171cdea7f91670d68db7349379c44115fc2a0b9950b65dba8f75",
+        "af11164ee9da4aeba2d4d5d33c5a39ed65c46f2355ec89073b6aebee4825a41c"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.3.0/otr-windows-arm64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.4.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.4.0/otr-windows-arm64.exe#/otr.exe"
       ],
       "hash": [
-        "cc09f943f25fe9b84d42c029ab3494d455ab79206636a5dfa34466f4ff57e5c0",
-        "6c78728f9d1332908a05a739685d63a94e6b84540e0b9cb1d4e10b8b85b48af5"
+        "e28a14bef4c7b03520bf19d0b9d16c1e961f2339ec23e88308c25d68586bf157",
+        "bbfd3faf4de9169b164ae608951102c6c5154a6f868acc5cd7a87fbd091a6345"
       ]
     }
   },
