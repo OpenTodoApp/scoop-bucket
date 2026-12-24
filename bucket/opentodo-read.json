@@ -1,28 +1,28 @@
 {
   "##": "Made by scripts/release/stores.sh in https://github.com/OpenTodoApp/OpenTodoRead: do not edit by hand.",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Self-hosted reader: everything you follow, down to five articles a day",
   "homepage": "https://read.open-todo.app",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.6.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.6.0/otr-windows-amd64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.7.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.7.0/otr-windows-amd64.exe#/otr.exe"
       ],
       "hash": [
-        "fb88afedce887c714a3d6c761fbf4a4e87d06394eec1612b722564c5fa19c0bc",
-        "79251a558c77f82f9bdcc876d578f3e26c11f2466015db2e98df5b4703c739f6"
+        "0e30e909676485b3091c9fd46c907471420db81aeb2d3ceab302451130fc97cb",
+        "523b10d00cbca918803d262a9543da146c58b7988e704da0a4f8b415a6c9e348"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.6.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.6.0/otr-windows-arm64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.7.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.7.0/otr-windows-arm64.exe#/otr.exe"
       ],
       "hash": [
-        "fe08d656a202ff24baa4eed2f29bc391629b6da5402be5f16bc320435b269f66",
-        "849adb56951455f00c12af356d98c2f2206bfc6bc204c222d14f6e7e3dd4941d"
+        "752e6d030e56eb9f65616e6583c1f81133bdc91dcedc207e8ddaed52fcaaa482",
+        "33c2a74959b8c941cc01b66c31cdb61916ffccdd0002d9a6b39ce19764a00649"
       ]
     }
   },
