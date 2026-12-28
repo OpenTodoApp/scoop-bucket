@@ -1,28 +1,28 @@
 {
   "##": "Made by scripts/release/stores.sh in https://github.com/OpenTodoApp/OpenTodoRead: do not edit by hand.",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "Self-hosted reader: everything you follow, down to five articles a day",
   "homepage": "https://read.open-todo.app",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.9.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.9.0/otr-windows-amd64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/otr-windows-amd64.exe#/otr.exe"
       ],
       "hash": [
-        "64ccf7cbd1ee644d66ea960ad3bd7974a10e41267006425bb0255cd07817e8ba",
-        "21e608032f11b41486b5ff47a87ebe5335aa4d6b9e474f69f594471bc4c069a2"
+        "166689bb600d1b0a0e3b6b083440e0ee952ce23e07f094cf2cc32f60e1875ca2",
+        "3a1fbe7986f92a1eade997d8a61086c0cf363976891c8e8ff7248d26189184a3"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.9.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.9.0/otr-windows-arm64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/otr-windows-arm64.exe#/otr.exe"
       ],
       "hash": [
-        "82b887f661d9196095bec53aaf98607fa83fcac0f3bac238454ddfea5a8cbf2d",
-        "ee591d002ce8574a10d4ad91bfaf9ec50269985d1ba4aee96af2d94f251c9c00"
+        "d88b9baa066d37dc4617dafeef07eb256dc9c6972036b5d554a2afd428cbb2fc",
+        "9dcb2deb55b9793fe5909e6d1864db8878447a69753aecc06b0a04cd93f7a234"
       ]
     }
   },
