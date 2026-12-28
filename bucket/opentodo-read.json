@@ -1,28 +1,28 @@
 {
   "##": "Made by scripts/release/stores.sh in https://github.com/OpenTodoApp/OpenTodoRead: do not edit by hand.",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "description": "Self-hosted reader: everything you follow, down to five articles a day",
   "homepage": "https://read.open-todo.app",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/otr-windows-amd64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.11.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.11.0/otr-windows-amd64.exe#/otr.exe"
       ],
       "hash": [
-        "166689bb600d1b0a0e3b6b083440e0ee952ce23e07f094cf2cc32f60e1875ca2",
-        "3a1fbe7986f92a1eade997d8a61086c0cf363976891c8e8ff7248d26189184a3"
+        "bf91db42c53ffcb8f011999f02b4806bb532bd45aeb57f089c429626dc20ea98",
+        "ee04a0a26f9cb1786026b7b063f726b580f69103199895c99fdce67cd1d045a4"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.10.0/otr-windows-arm64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.11.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.11.0/otr-windows-arm64.exe#/otr.exe"
       ],
       "hash": [
-        "d88b9baa066d37dc4617dafeef07eb256dc9c6972036b5d554a2afd428cbb2fc",
-        "9dcb2deb55b9793fe5909e6d1864db8878447a69753aecc06b0a04cd93f7a234"
+        "607526c69a4d9278259470f17b2d6d18ba2dd23e27475b2297892520f325069b",
+        "0c1c466391948cb879bfb4286ca099fe3e21337ee128a270fc6be2bf681d6271"
       ]
     }
   },
