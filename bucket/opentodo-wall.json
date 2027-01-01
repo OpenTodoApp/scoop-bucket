@@ -1,0 +1,37 @@
+{
+  "##": "Made by scripts/release/stores.sh in https://github.com/OpenTodoApp/OpenTodoWall: do not edit by hand.",
+  "version": "0.1.0",
+  "description": "Self-hosted walls for pictures, notes, links and tasks",
+  "homepage": "https://wall.open-todo.app",
+  "license": "AGPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": [
+        "https://github.com/OpenTodoApp/OpenTodoWall/releases/download/v0.1.0/opentodowall-windows-amd64.exe#/opentodowall.exe",
+        "https://github.com/OpenTodoApp/OpenTodoWall/releases/download/v0.1.0/otw-windows-amd64.exe#/otw.exe"
+      ],
+      "hash": [
+        "35f23a7f7ef46b80f7bcfaf13c80b01368cf2d6894ced79a4d71e09404c4a213",
+        "24f7d86f058defd6fcec47d7d46b2bb1dd3b48145dfef31a1b5f7f4d020b25f4"
+      ]
+    },
+    "arm64": {
+      "url": [
+        "https://github.com/OpenTodoApp/OpenTodoWall/releases/download/v0.1.0/opentodowall-windows-arm64.exe#/opentodowall.exe",
+        "https://github.com/OpenTodoApp/OpenTodoWall/releases/download/v0.1.0/otw-windows-arm64.exe#/otw.exe"
+      ],
+      "hash": [
+        "bcc76dd7405ca4dbc11f6ff05ec0074df1cf9172af52cde2735ab7f6fe7c9424",
+        "beba2109db14606c5b14346159fa34b14d6a40b3d53cb0b8e2105f3e30fe0fb5"
+      ]
+    }
+  },
+  "bin": [
+    "opentodowall.exe",
+    "otw.exe"
+  ],
+  "persist": "data",
+  "env_set": {
+    "OTW_DATA_DIR": "$dir\\data"
+  }
+}
