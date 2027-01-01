@@ -1,28 +1,28 @@
 {
   "##": "Made by scripts/release/stores.sh in https://github.com/OpenTodoApp/OpenTodoRead: do not edit by hand.",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "Self-hosted reader: everything you follow, down to five articles a day",
   "homepage": "https://read.open-todo.app",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.12.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.12.0/otr-windows-amd64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.13.0/opentodoread-windows-amd64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.13.0/otr-windows-amd64.exe#/otr.exe"
       ],
       "hash": [
-        "1cfddd2efac8205a7a68736c932b67891c9afa25d2330a058d208f76df706819",
-        "f8ab197b52d5e9962b9ed9e16bd9706b36a3ed939f35d2f30e76c8060238a096"
+        "1d638c1724926dd928c40e336c6d7de4600a748cb8de5248a3d9c21a974a05cd",
+        "f2a257b21c610210e2fd0a4a24149f12ae468e9fd021ccfd5839e52aced8638a"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.12.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
-        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.12.0/otr-windows-arm64.exe#/otr.exe"
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.13.0/opentodoread-windows-arm64.exe#/opentodoread.exe",
+        "https://github.com/OpenTodoApp/OpenTodoRead/releases/download/v0.13.0/otr-windows-arm64.exe#/otr.exe"
       ],
       "hash": [
-        "d1ab7bcfeca8a04f1de6a6e90eb60b90b225f45961f5c1395e41642e50a1c3d3",
-        "8943c1b47b4e0ff83c379ba76b50672ce766ae942018ccf04767d5d3e1f5318c"
+        "3081a3a31ad2f6712567dc19a9a3723e59d7f7fcf6642e4743f978acd2a3bd67",
+        "7316bc31ece34419e61253726f3cd077e46756748339c4628fa1cab898f2f4f4"
       ]
     }
   },
